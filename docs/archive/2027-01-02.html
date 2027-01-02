@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI News Hub — 2027-01-02</title>
+
+<style>
+  :root {
+    --bg: #0b0d12;
+    --card: #151822;
+    --text: #e8e9ed;
+    --muted: #9a9fae;
+    --accent: #7c9eff;
+    --border: #232735;
+  }
+  html.light {
+    --bg: #f6f7fb;
+    --card: #ffffff;
+    --text: #16181f;
+    --muted: #666b78;
+    --accent: #3f5fd8;
+    --border: #e4e6ed;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 32px 16px 80px;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header { margin-bottom: 20px; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  .nav-links { font-size: 13px; margin-top: 10px; }
+  .nav-links a { color: var(--accent); text-decoration: none; margin-right: 14px; }
+  .nav-links a:hover { text-decoration: underline; }
+  .theme-toggle {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .theme-toggle:hover { border-color: var(--accent); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+  }
+  .card h2 { font-size: 16px; margin: 0 0 8px; line-height: 1.4; }
+  .card h2 a { color: var(--text); text-decoration: none; }
+  .card h2 a:hover { color: var(--accent); }
+  .meta { font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+  .summary { font-size: 14px; line-height: 1.55; color: var(--text); opacity: 0.85; }
+  .empty { text-align: center; color: var(--muted); padding: 60px 0; }
+  .archive-list { list-style: none; padding: 0; margin: 0; }
+  .archive-list li { margin-bottom: 8px; }
+  .archive-list a {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 16px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+  }
+  .archive-list a:hover { border-color: var(--accent); }
+  footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 32px; }
+</style>
+<script>
+  (function() {
+    var saved = localStorage.getItem('ai-news-theme');
+    if (saved === 'light') document.documentElement.classList.add('light');
+  })();
+</script>
+
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>🧠 AI News Hub</h1>
+      <div class="subtitle">Digest for 2027-01-02</div>
+      <div class="nav-links"><a href="../index.html">← Today</a><a href="index.html">All days</a></div>
+    </div>
+    <button class="theme-toggle" onclick="toggleTheme()">☀️ / 🌙 Toggle theme</button>
+  </header>
+  
+  <div class="card">
+    <h2><a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" target="_blank" rel="noopener">Plaud says a hacker may have accessed your private recordings and conversations</a></h2>
+    <div class="meta">The Verge AI · Jan 01, 2027 21:08 UTC</div>
+    <div class="summary">Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]</div>
+  </div>
+
+  <div class="card">
+    <h2><a href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" target="_blank" rel="noopener">How to regain control of your feed if you’re sticking with social media</a></h2>
+    <div class="meta">TechCrunch AI · Jan 01, 2027 18:00 UTC</div>
+    <div class="summary">Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.</div>
+  </div>
+
+  <div class="card">
+    <h2><a href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" target="_blank" rel="noopener">Anthropic says it ‘unintentionally’ sent chat and location data to a third party</a></h2>
+    <div class="meta">The Verge AI · Jan 01, 2027 16:56 UTC</div>
+    <div class="summary">Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that "Sift doesn't need all this data, and we shouldn't have sent it," as reported earlier by Axios and Business Insider. Sift's website says it [&#8230;]</div>
+  </div>
+
+  <footer>3 stories on 2027-01-02</footer>
+</div>
+
+<script>
+  function toggleTheme() {
+    var html = document.documentElement;
+    html.classList.toggle('light');
+    localStorage.setItem('ai-news-theme', html.classList.contains('light') ? 'light' : 'dark');
+  }
+</script>
+
+</body>
+</html>
